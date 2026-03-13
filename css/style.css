@@ -1,0 +1,112 @@
+.Habilidades{
+    color:#F0A062;
+    font-size:3;
+    font-family:cursive;
+}
+
+.Hobbies{
+    color:#DE185A;
+    border-color: black;
+    border-width:3px;
+    font-size:3;
+    font-family:sans-serif; 
+    text-align-last:auto;
+}
+
+.Deb{
+    color:#ab7c37;
+    font-size:3;
+    font-family:inherit;  
+}
+ 
+.Fort{
+    color:#ab7c37;
+    font-size:3;
+    font-family:inherit;  
+}
+
+
+.HistoriaAcadémica{
+    color:#F08762;
+    font-size:3;
+    font-family:monospace;  
+}
+
+table, th, td{
+    border: 1px solid black;
+}
+
+.Deb1{
+    border-style: dashed;
+    text-align-last: left;
+    border-width: medium;
+    border-color: #F08762;
+    
+}
+
+.Deb2{
+    border-style:dotted;
+    text-align-last: right; 
+    border-width:thick;
+    border-color: #bfba3b;  
+    
+}
+
+.Deb3{
+   border-style:groove;
+    text-align-last:center;
+    border-width:5px;
+    border-color: #3bbfa1;  
+    
+}
+
+.Deb4{
+    border-style: outset;
+    text-align-last: end;
+    border-width:6px;
+    border-color:#62c4f0;
+    
+}
+
+.Deb5{
+    border-style:inset;
+    text-align-last:unset;
+    border-width:4px;
+    border-color: #cda1ee; 
+    
+}
+
+.Deb6{
+    border-style:ridge;
+    text-align-last:center;
+    border-width:4px;
+    border-color: #eea1e3;
+    
+}
+
+.Deb7{
+    border-style:double;
+    text-align-last:left;
+    border-width:4px;
+    border-color: #91825d;
+}
+
+.Deb8{
+    border-style:solid;
+    text-align-last:inherit;
+    border-width:4px;
+    border-color: #dc5278;
+}
+
+.card-title{
+    color:#06207c;
+    font-size:3;
+    font-family:'Trebuchet MS';
+}
+
+.card-text{
+    color:#e4e8f4;
+    font-size:3;
+    font-family:cursive;
+    
+}
